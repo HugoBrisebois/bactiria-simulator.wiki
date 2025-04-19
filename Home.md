@@ -7,6 +7,12 @@
 To start building this project, first you to have to install the following libraries: pygame, sys, random and finally numpy, then all that is left is to import them. And you have the basis for the project.
 
 
-April 18 2025, 
+April 18, 2025, 
 
->today, the basis of the project has been built with the environment that can be edited with 
+>today, the basis of the project has been built with the environment that can be edited with water, food, obstacles as well as being able to place multiple water sources and food sources as well as have multiple bacteria that expand to find food and water, though there is no way to stop the simulation and to rest the canvas after stopping the simulation.
+
+***
+
+April 19, 2025
+
+today, some of the features  that were implemented were
