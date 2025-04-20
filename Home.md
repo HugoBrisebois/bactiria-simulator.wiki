@@ -15,4 +15,4 @@ April 18, 2025,
 
 April 19, 2025
 
->today, some of the features that were implemented today are a data base to store all the actions taken by the ML RL model, another thing that was implemented is that the program is logging it's every action as well as logging if there was a reward or not, though that is 
+>today, some of the features that were implemented today are a data base to store all the actions taken by the ML RL model, another thing that was implemented is that the program is logging it's every action as well as logging if there was a reward or not, though the reward system is not implemented yet. the basis of the ML RL system has been implemented as well as it having a function to train and use the trained ML model.
